@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Consistency Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header><h1>Consistency Tracker</h1></header>
+    <div class="container">
+        <form id="activityForm">
+            <input type="text" id="activityInput" placeholder="Enter an activity..."/>
+            <button type="submit">+Add</button>
+        </form>
+          <div id="activityList">
+            <!-- Activity items will be dynamically added here -->
+          </div>
+            <h2>Progress</h2> 
+            <canvas id="progressChart"></canvas>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+<script src="charts.js"></script>
+</body>
+</html>
